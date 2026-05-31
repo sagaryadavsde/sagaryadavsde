@@ -7,6 +7,7 @@ Aspiring Full Stack Developer (MERN)
 I am passionate about web development and continuously improving my problem-solving and software development skills. Currently, I am focused on building full-stack applications and strengthening my knowledge of modern web technologies.
 
 Technical Skills
+
 Programming Languages
 - JavaScript
 - C++
